@@ -1,6 +1,6 @@
 # Accès à la base de données de la plateforme Heroku
 
-## pgAdmin3
+## Installation du logiciel client
 
 ### Windows
 Télécharger le logiciel pgAdmin3 [ici](http://www.pgadmin.org/download/windows.php) et l'installer.
