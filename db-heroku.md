@@ -13,7 +13,7 @@ Télécharger le logiciel [pgAdmin3](http://www.pgadmin.org/download/windows.php
  - Nom : `FSCF (heroku)`
  - Hôte : `ec2-54-83-201-196.compute-1.amazonaws.com`
  - Port TCP : `5432`
- - Service : 
+ - Service : *(laisser vide)*
  - Base maintenance : `d6469v9qcgt0jl`
  - Nom utilisateur : `eamzwugpfnihrj`
  - Mot de passe : `********` *(communiqué par mail)*
